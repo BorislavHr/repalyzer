@@ -2,11 +2,11 @@
 
 **Your replays have more to teach you.**
 
-Repalyzer is a free Windows app that turns your StarCraft: Remastered replays into a searchable library, player trends and an in-depth review of every game: APM, hotkeys, build orders, economy, a 0–10 Skill shape, and the one thing to fix before your next game. It works offline, needs no account, and never uploads your replays.
+Repalyzer is a free Windows app that turns your StarCraft: Remastered replays into a searchable library, player trends, and an in-depth review of every game: APM, hotkeys, build orders, economy, a 0–10 Skill shape, and the one thing to fix before your next game. It works offline, needs no account, and never uploads your replays.
 
-Made by **Grast** (Borislav Christov) for the Brood War community.
+Made by **Grast** (Borislav Hristov) for the Brood War community.
 
-- **Website, screenshots, install guide and FAQ:** https://starkraftika.com/repalyzer
+- **Website, screenshots, install guide, and FAQ:** https://starkraftika.com/repalyzer
 - **Support and feedback:** [Discord, the Repalyzer channel on the Team Psi server](https://discord.gg/AB6VKn7Mmk)
 
 ## Download
@@ -17,7 +17,7 @@ The same installer is also available from https://starkraftika.com/repalyzer/dow
 
 ### The installer is unsigned
 
-Repalyzer is a free hobby project and the installer is not code-signed, so your browser and Windows SmartScreen will warn you ("Unknown publisher"). That is expected. To be sure you have the genuine file:
+Repalyzer is a free hobby project and the installer isn't code-signed, so your browser and Windows SmartScreen will warn you ("Unknown publisher"). That is expected. To be sure you have the genuine file:
 
 1. Download the installer and the `.sha256` file from the same release, or read the checksum in the release notes.
 2. In a terminal in your Downloads folder, run:
@@ -58,4 +58,4 @@ Repalyzer is free to use and share. See [LICENSE](LICENSE) for the terms.
 
 ## Disclaimer
 
-Repalyzer is an unofficial fan project and is not affiliated with, endorsed by or sponsored by Blizzard Entertainment. StarCraft and Brood War are trademarks or registered trademarks of Blizzard Entertainment, Inc. Repalyzer does not include any StarCraft game data; the simulation features read data from your own installation. The integrity review reports evidence only and never declares a player guilty.
+Repalyzer is an unofficial fan project and is not affiliated with, endorsed by, or sponsored by Blizzard Entertainment. StarCraft and Brood War are trademarks or registered trademarks of Blizzard Entertainment, Inc. Repalyzer does not include any StarCraft game data; the simulation features read data from your own installation. The integrity review reports evidence only and never declares a player guilty.
